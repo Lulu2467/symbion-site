@@ -5257,19 +5257,17 @@ html[lang="en"] .hp-title {
 
 .hp-panel {
   margin: 0 0 clamp(2.5rem, 6vh, 3.75rem);
-  padding: clamp(1.25rem, 3vw, 2rem);
-  border-radius: 18px;
-  background: #eaf4fa;
-  overflow: hidden;
+  padding: 0;
+  background: none;
 }
 .hp-panel img {
   display: block;
   width: 100%;
   height: auto;
+  border: 0;
   border-radius: 12px;
-  border: 1px solid rgba(9, 9, 11, .08);
-  background: #fff;
-  box-shadow: 0 22px 48px -30px rgba(24, 36, 48, .4);
+  background: none;
+  box-shadow: none;
 }
 
 .hp-grid {
